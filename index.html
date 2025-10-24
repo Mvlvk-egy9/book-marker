@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="icon/favpng_64382cf4afdd0de469b1eb28e9aa9504.ico" type="image/x-icon">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/index.min.css">
+</head>
+<body>
+    <main class="container">
+        <div class="container py-5 position-relative d-flex justify-content-center">
+            <h1 class="py-2 position-relative text-bookmarker">Bookmarker</h1>
+        </div>
+        <div class="border-bookmarker"></div>
+            <h3 class=" py-3 d-flex justify-content-center align-items-center gap-2 book-mark-fav">
+                <i class="fa-solid fa-bookmark fa-lg"></i>
+                Bookmark your favorite sites
+                <i class="fa-solid fa-bookmark fa-lg"></i>
+            </h3>
+            <label for="Site-Name" class="style-input pb-2">
+                <i class="fa-solid fa-book-bookmark"></i>
+                Site Name
+            </label>
+            <input type="text" placeholder="Bookmark Name" class="form-control" id="book-marker-name" required>
+            <label for="Site-Name" class="style-input pb-2 pt-4">
+                <i class="fa-solid fa-link"></i>
+                Site URL
+            </label>
+            <input type="url" placeholder="Website URL" class="form-control" id="book-marker-url" required>
+            <div class="d-flex align-items-center justify-content-center py-4">
+                <button type="submit" id="submitbtn" class="submit-style btn px-5" >Submit</button>
+            </div>
+            <div class="border-bookmarker"></div>
+            <div class="table-responsive text-center mt-5 align-middle">
+                <table class="table text-center align-middle">
+                <thead id="table-head">
+                    <tr>
+                        <th class="text-table-book-mark">Index</th>
+                        <th class="text-table-book-mark">Website Name</th>
+                        <th class="text-table-book-mark">Visit</th>
+                        <th class="text-table-book-mark">Delete</th>
+                    </tr>
+                </thead>
+                <tbody id="table-content">
+                </tbody>
+            </table>
+            </div>
+<div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+<div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+    <div class="modal-header d-flex gap-2">
+        <div class="circles circle-1"></div>
+        <div class="circles circle-2"></div>
+        <div class="circles circle-3"></div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+    </div>
+    <div class="modal-body">
+        <p class="p-url pb-3">Site Name or Url is not valid, Please follow the rules below :</p>
+        <ul class="fa-ul ul-modal li-text">
+<li class="pb-3"><span class="fa-li"><i class="fa-regular fa-circle-right ico-style"></i></span>Site Name must be at least 3 characters long.</li>
+<li><span class="fa-li"><i class="fa-regular fa-circle-right ico-style"></i></span>Site URL must be a valid one</li>
+</ul>
+    </div>
+    </div>
+</div>
+</div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>
